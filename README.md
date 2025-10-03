@@ -1,0 +1,1 @@
+The convolutional neural network is designed for object classification, trained on the FashionMNIST dataset, the most accurate model of 50 epochs, if necessary, you can retrain it, everything is described in the code.
